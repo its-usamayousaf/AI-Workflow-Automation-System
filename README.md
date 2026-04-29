@@ -21,3 +21,48 @@ The system processes input data (email text), applies machine learning classific
 
 ## 🔄 Workflow Architecture
 # AI-Workflow-Automation-System
+
+User Input (Email Text)
+↓
+Preprocessing (Text Cleaning)
+↓
+AI Classification (ML Model)
+↓
+Decision Logic
+↓
+Action Generation
+↓
+Structured Output (JSON Response)
+
+
+---
+
+## ✨ Features
+- 🧠 Machine Learning-based email classification
+- 📊 Categories: Inquiry, Complaint, Feedback
+- ⚡ FastAPI-based REST API
+- 📦 Structured JSON output
+- 📝 Logging of processed requests
+- ⚠️ Error handling for robust execution
+
+
+
+## 🛠️ Technologies Used
+- Python
+- FastAPI (API framework)
+- Scikit-learn (ML model)
+  - TF-IDF Vectorizer
+  - Logistic Regression
+- Logging module
+
+
+
+## 📂 Project Structure
+
+ai_workflow/
+│── src/
+│ ├── classifier.py
+│ ├── processor.py
+│── app.py
+│── requirements.txt
+│── README.md
